@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Patient Symptom Checker</string>
+    <string name="title_symptom_checker">Patient Symptom Checker</string>
+    <string name="label_name">Name:</string>
+    <string name="label_age">Age:</string>
+    <string name="label_gender">Gender:</string>
+    <string name="label_symptoms">Symptoms:</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="symptom_fever">Fever</string>
+    <string name="symptom_cough">Cough</string>
+    <string name="symptom_headache">Headache</string>
+    <string name="symptom_fatigue">Fatigue</string>
+    <string name="button_submit">Submit</string>
+    <string name="desc_logo">App Logo</string>
+    <string name="error_missing_info">Please fill in all fields.</string>
+    <string name="result_no_symptoms">Hello %1$s (%2$s, %3$s), you have no symptoms selected.</string>
+    <string name="result_with_symptoms">Hello %1$s (%2$s, %3$s), your symptoms: %4$s.</string>
+</resources>
